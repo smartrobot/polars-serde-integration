@@ -1,0 +1,19 @@
+[package]
+name = "polars-serde"
+version = "0.1.0"
+edition = "2021"
+description = "Bidirectional conversion between Polars DataFrames and serde-compatible structs"
+license = "MIT OR Apache-2.0"
+keywords = ["polars", "serde", "dataframe", "conversion"]
+categories = ["data-structures", "encoding"]
+
+[dependencies]
+polars = { workspace = true }
+serde = { workspace = true }
+serde_arrow = { workspace = true }
+arrow = { workspace = true }
+df-interchange = { workspace = true }
+
+[dev-dependencies]
+polars-cols = { path = "../polars-cols" }
+paste = { workspace = true }

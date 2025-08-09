@@ -1,0 +1,15 @@
+[package]
+name = "polars-examples"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "complete_example"
+path = "complete_example.rs"
+
+[dependencies]
+polars = { workspace = true }
+serde = { workspace = true }
+paste = { workspace = true }
+polars-serde = { path = "../polars-serde" }
+polars-cols = { path = "../polars-cols" }

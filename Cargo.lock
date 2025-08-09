@@ -1891,6 +1891,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "polars-cols"
+version = "0.1.0"
+dependencies = [
+ "paste",
+ "proc-macro2",
+ "quote",
+ "syn",
+]
+
+[[package]]
 name = "polars-compute"
 version = "0.50.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1979,6 +1989,17 @@ dependencies = [
  "regex",
  "signal-hook",
  "simdutf8",
+]
+
+[[package]]
+name = "polars-examples"
+version = "0.1.0"
+dependencies = [
+ "paste",
+ "polars",
+ "polars-cols",
+ "polars-serde",
+ "serde",
 ]
 
 [[package]]
@@ -2218,6 +2239,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "polars-serde"
+version = "0.1.0"
+dependencies = [
+ "arrow",
+ "df-interchange",
+ "paste",
+ "polars",
+ "polars-cols",
+ "serde",
+ "serde_arrow",
+]
+
+[[package]]
 name = "polars-sql"
 version = "0.50.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2328,19 +2362,6 @@ dependencies = [
  "stacker",
  "uuid",
  "version_check",
-]
-
-[[package]]
-name = "polars_examples"
-version = "0.1.0"
-dependencies = [
- "arrow",
- "arrow-array",
- "df-interchange",
- "polars",
- "polars-arrow",
- "serde",
- "serde_arrow",
 ]
 
 [[package]]
